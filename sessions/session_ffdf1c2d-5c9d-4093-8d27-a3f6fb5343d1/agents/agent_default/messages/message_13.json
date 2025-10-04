@@ -1,0 +1,56 @@
+{
+  "message": {
+    "role": "assistant",
+    "content": [
+      {
+        "toolUse": {
+          "toolUseId": "NlmrqZusX",
+          "name": "search",
+          "input": {
+            "query": "global market size for AI-powered fitness apps 2024"
+          }
+        }
+      },
+      {
+        "toolUse": {
+          "toolUseId": "4RafesbwB",
+          "name": "search",
+          "input": {
+            "query": "top competitors in AI fitness app market 2024"
+          }
+        }
+      },
+      {
+        "toolUse": {
+          "toolUseId": "lNy4lFgv9",
+          "name": "search",
+          "input": {
+            "query": "demand trends for AI fitness apps 2024"
+          }
+        }
+      },
+      {
+        "toolUse": {
+          "toolUseId": "oJSrW7x3D",
+          "name": "search",
+          "input": {
+            "query": "target audience for AI fitness apps demographics"
+          }
+        }
+      },
+      {
+        "toolUse": {
+          "toolUseId": "yd8Cd6QxC",
+          "name": "search",
+          "input": {
+            "query": "monetization strategies for AI fitness apps"
+          }
+        }
+      }
+    ]
+  },
+  "message_id": 13,
+  "redact_message": null,
+  "created_at": "2025-10-04T09:49:04.234911+00:00",
+  "updated_at": "2025-10-04T09:49:04.234915+00:00"
+}
